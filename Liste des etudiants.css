@@ -1,0 +1,64 @@
+* {
+        margin:0;
+        padding:0;
+    }
+    form {
+        display: flex;
+        margin: 100px 15% 10px;
+        gap: 15px;
+        height: 50px;
+    }
+    input:focus {
+        outline: none;
+        border: 2.5px solid aqua;
+        box-shadow: 0 0 2.5px aqua;
+    }
+    input {
+        width: 75%;
+        border-radius: 7.5px;
+        padding-left: 1.5%;
+        border: 2.5px solid aqua;
+        padding-right: 1%;
+    }
+    button:hover {
+        box-shadow: 0 0 5.5px rgb(10, 235, 235);
+    }
+    button {
+        background-color:aqua;
+        border-radius: 7.5px;
+        width: 30%;
+        border: .5px solid rgb(10, 235, 235);
+    }
+    #nameAdded {
+        margin: 25px 15%;
+        overflow-y: auto;
+        flex-direction: column;
+        max-height: 325px;
+        padding-right: 2.5px;
+    }
+    #nameAdded::-webkit-scrollbar {
+        width: 5px;
+    }
+    #nameAdded::-webkit-scrollbar-thumb {
+        background-color: indigo;
+        border-radius: 2.5px;
+    }
+    #nameAdded::-webkit-scrollbar-button { display: none; }
+    .student-card {
+        border: 2.5px solid aqua;
+        border-radius: 7.5px;
+        padding: 15px 15px;
+        background-color: #f5f5f5;
+        text-align: left;
+        font-weight: bold;
+        margin-bottom: 7.5px;
+    }
+    @media (min-width: 540px) {
+    form {
+        margin: 100px 12.5% 15px;
+    }
+    #nameAdded {
+        margin: 50px 12.5%;
+        max-height: 325px;
+    }
+    }
